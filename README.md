@@ -1,4 +1,4 @@
-fibonacci-kata
+### fibonacci-kata
 
 A TDD kata: Fibonacci, from notebook exploration to a tested, published package.
 
